@@ -1,0 +1,14 @@
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\bin\Debug\net8.0\Static_Extentions.exe
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\bin\Debug\net8.0\Static_Extentions.deps.json
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\bin\Debug\net8.0\Static_Extentions.runtimeconfig.json
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\bin\Debug\net8.0\Static_Extentions.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\bin\Debug\net8.0\Static_Extentions.pdb
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\Static_Extentions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\Static_Extentions.AssemblyInfoInputs.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\Static_Extentions.AssemblyInfo.cs
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\Static_Extentions.csproj.CoreCompileInputs.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\Static_Extentions.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\refint\Static_Extentions.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\Static_Extentions.pdb
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\Static_Extentions.genruntimeconfig.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask18\Static_Extentions\Static_Extentions\obj\Debug\net8.0\ref\Static_Extentions.dll
